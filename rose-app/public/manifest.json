@@ -1,0 +1,18 @@
+{
+  "name": "สวนกุหลาบของฉัน",
+  "short_name": "สวนกุหลาบ",
+  "description": "ตารางบำรุงกุหลาบรายวัน",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FBFAF6",
+  "theme_color": "#1A2847",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/rose-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

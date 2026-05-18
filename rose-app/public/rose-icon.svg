@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="115" fill="#1A2847"/>
+  <g transform="translate(256 256)">
+    <!-- Rose petals -->
+    <circle r="60" fill="#C9A14A"/>
+    <path d="M0 -40 C -25 -55, -45 -40, -30 -15 L 0 0 Z" fill="#D4AF37"/>
+    <path d="M0 -40 C 25 -55, 45 -40, 30 -15 L 0 0 Z" fill="#D4AF37"/>
+    <path d="M-40 0 C -55 -25, -40 -45, -15 -30 L 0 0 Z" fill="#E0C786"/>
+    <path d="M40 0 C 55 -25, 40 -45, 15 -30 L 0 0 Z" fill="#E0C786"/>
+    <path d="M-40 0 C -55 25, -40 45, -15 30 L 0 0 Z" fill="#E0C786"/>
+    <path d="M40 0 C 55 25, 40 45, 15 30 L 0 0 Z" fill="#E0C786"/>
+    <path d="M0 40 C -25 55, -45 40, -30 15 L 0 0 Z" fill="#D4AF37"/>
+    <path d="M0 40 C 25 55, 45 40, 30 15 L 0 0 Z" fill="#D4AF37"/>
+    <circle r="20" fill="#1A2847"/>
+  </g>
+</svg>
